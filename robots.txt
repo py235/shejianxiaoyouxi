@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://shejianxiaoyouxi.xjgzy.com/sitemap.xml
